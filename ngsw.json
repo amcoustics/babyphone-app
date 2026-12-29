@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1798564577165,
+  "timestamp": 1798578344044,
   "index": "./index.html",
   "assetGroups": [
     {
@@ -14,7 +14,7 @@
         "./capture-worklet.js",
         "./favicon.ico",
         "./index.html",
-        "./main-JBN7OU5M.js",
+        "./main-DK4OJCLI.js",
         "./manifest.webmanifest",
         "./styles-CG454BZA.css"
       ],
@@ -72,12 +72,12 @@
     "./icons/icon-512x512.png": "5072b94429e3bacf180603e08034f04d79862122",
     "./icons/icon-72x72.png": "67200aacf12e6e6da9ecc0d4c27bc306b13ccf34",
     "./icons/icon-96x96.png": "e38e2cb8146971e00b619208b35cdccd4b84aa98",
-    "./index.html": "97f81906d9671ed259a3156078e16be09e32f1a3",
+    "./index.html": "19ce060e029e241e20f4b79127aa5e47f9c9a31d",
     "./litert/litert_wasm_compat_internal.js": "aacb71f7f0de08bd96b29c5063d99b71fff543c9",
     "./litert/litert_wasm_compat_internal.wasm": "58a365ae43a27990dd5e7fd00b750bdeb0be87b3",
     "./litert/litert_wasm_internal.js": "1c27fccb991f585fa04c3b82c25e53ec9601da67",
     "./litert/litert_wasm_internal.wasm": "2862cdf78dd17d0b5dea4506c61707c3913a6375",
-    "./main-JBN7OU5M.js": "eba0eef2768fb9bfa3e65b223c884a3d3406e13e",
+    "./main-DK4OJCLI.js": "4459a77a3121bfcf4f663ac9269e5daaf0c9611f",
     "./manifest.webmanifest": "25785a57977d90ac73f797c05198b75c34635f8f",
     "./models/baby_embedding.json": "ba976aa9eff86c60c4bba327aa882114510fd884",
     "./models/embedding_quantization.json": "91aba5262a6bdd6f9770b7012586f1277aabc751",
