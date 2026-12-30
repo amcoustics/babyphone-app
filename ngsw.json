@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1798589022671,
+  "timestamp": 1798627666288,
   "index": "./index.html",
   "assetGroups": [
     {
@@ -14,9 +14,9 @@
         "./capture-worklet.js",
         "./favicon.ico",
         "./index.html",
-        "./main-OD7VWJIC.js",
+        "./main-ITYIGY7R.js",
         "./manifest.webmanifest",
-        "./styles-CG454BZA.css"
+        "./styles-XGAFLFEL.css"
       ],
       "patterns": []
     },
@@ -72,19 +72,19 @@
     "./icons/icon-512x512.png": "5072b94429e3bacf180603e08034f04d79862122",
     "./icons/icon-72x72.png": "67200aacf12e6e6da9ecc0d4c27bc306b13ccf34",
     "./icons/icon-96x96.png": "e38e2cb8146971e00b619208b35cdccd4b84aa98",
-    "./index.html": "2170c99c3413aa56b5942608778ccb5c0ab9d15b",
+    "./index.html": "f6d2c2dcc6219d90cdf44eb19fc0ad756b1669f2",
     "./litert/litert_wasm_compat_internal.js": "aacb71f7f0de08bd96b29c5063d99b71fff543c9",
     "./litert/litert_wasm_compat_internal.wasm": "58a365ae43a27990dd5e7fd00b750bdeb0be87b3",
     "./litert/litert_wasm_internal.js": "1c27fccb991f585fa04c3b82c25e53ec9601da67",
     "./litert/litert_wasm_internal.wasm": "2862cdf78dd17d0b5dea4506c61707c3913a6375",
-    "./main-OD7VWJIC.js": "bbbe644d629f25219fecadb7f4d5fbf117541f41",
-    "./manifest.webmanifest": "25785a57977d90ac73f797c05198b75c34635f8f",
+    "./main-ITYIGY7R.js": "27877243d0542ec130cf1e7e6ba76c99239d1992",
+    "./manifest.webmanifest": "84fbba7a4d69976b65a482284e24e592b7a565df",
     "./models/baby_embedding.json": "ba976aa9eff86c60c4bba327aa882114510fd884",
     "./models/embedding_quantization.json": "91aba5262a6bdd6f9770b7012586f1277aabc751",
     "./models/machine_embedding.json": "b52095816c06395ad7793dd5ad380dfdfc33f139",
     "./models/rules.json": "fa7c198c5ab595df7f1e05dca4fbd63deccbc24c",
     "./models/yamnet_with_embedding.tflite": "bc48c75d65ad0cc317dd6a9892f6328827c1bc9b",
-    "./styles-CG454BZA.css": "97f62488b6c3f429a3cf7224f9638e8051fb8c7f"
+    "./styles-XGAFLFEL.css": "7ee4eb2ff00ff7600fcffba68610f543817a4ded"
   },
   "navigationUrls": [
     {

@@ -1,6 +1,8 @@
 {
     "name": "Babyphone Netcheck",
     "short_name": "Netcheck",
+    "description": "Babyphone im eigenen WLAN mit Messung der Verbindung",
+    "start_url": "./",
     "display": "standalone",
     "scope": "./",
     "icons": [
