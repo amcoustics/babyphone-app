@@ -1,7 +1,7 @@
 {
-    "name": "Babyphone Netcheck",
-    "short_name": "Netcheck",
-    "description": "Babyphone im eigenen WLAN mit Messung der Verbindung",
+    "name": "Babyphone",
+    "short_name": "Babyphone",
+    "description": "Elterngerät für das Babyphone im eigenen WLAN",
     "start_url": "./",
     "display": "standalone",
     "scope": "./",
