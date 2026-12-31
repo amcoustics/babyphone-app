@@ -11,9 +11,31 @@
         <link rel="icon" type="image/x-icon" href="favicon.ico">
         <link rel="manifest" href="manifest.webmanifest">
         <link rel="apple-touch-icon" href="icons/icon-192x192.png">
+        <script>
+            // Runs even where the app itself is too new for the browser, so it is written like in the old days.
+            window.addEventListener(
+                'error',
+                function (event) {
+                    var start = document.getElementById('start');
+                    if (start === null) {
+                        return; // the app is running and tells about problems itself
+                    }
+                    var isNotLoaded = event.target !== window && event.target.tagName === 'SCRIPT';
+                    if (isNotLoaded || event.target === window) {
+                        start.setAttribute('role', 'alert');
+                        start.textContent = start.getAttribute(isNotLoaded ? 'data-not-loaded' : 'data-too-old');
+                    } else {
+                        console.warn('start: something less important is missing', event.target);
+                    }
+                },
+                true,
+            );
+        </script>
     <style>:root{color-scheme:dark;--page:#0b0b0b;--surface:#191919;--ink:#efefef;--ink-2:#9c9c9c;--grid:#303030;--axis:#474747;--series:#338ced;--good:#0aac23;--warning:#fbb315;--critical:#dc3c3d;--audio:#35c4c4;--idle:#474747}*{box-sizing:border-box}body{margin:0;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);background:var(--page);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,sans-serif}</style><link rel="stylesheet" href="styles-XGAFLFEL.css" media="print" data-beasties-media="all"><noscript><link rel="stylesheet" href="styles-XGAFLFEL.css"></noscript></head>
     <body>
-        <app-web>Startet …</app-web>
+        <app-web><p id="start" style="max-width: 420px; margin: 0 auto; padding: 32px 20px; font-size: 1.15rem; line-height: 1.5" data-too-old="Das Babyphone kann hier nicht starten. Meistens ist der Browser zu alt: Bitte den Browser oder das Betriebssystem aktualisieren und diese Seite neu laden. Bitte dieses Gerät bis dahin nicht als Elterngerät verwenden." data-not-loaded="Die Seite wurde nicht vollständig geladen. Bitte die Verbindung prüfen und die Seite neu laden.">
+                Startet … Falls hier nichts weiter passiert, bitte den Browser aktualisieren und diese Seite neu laden.
+            </p></app-web>
         <noscript>Diese App benötigt JavaScript.</noscript>
-    <script src="main-3IVENPST.js" type="module"></script><script>document.querySelectorAll('link[data-beasties-media]').forEach(function(l){l.media=l.getAttribute('data-beasties-media');l.removeAttribute('data-beasties-media')})</script></body>
+    <script src="main-I3XVLW2S.js" type="module"></script><script>document.querySelectorAll('link[data-beasties-media]').forEach(function(l){l.media=l.getAttribute('data-beasties-media');l.removeAttribute('data-beasties-media')})</script></body>
 </html>
