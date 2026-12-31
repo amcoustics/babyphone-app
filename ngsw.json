@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1798725386926,
+  "timestamp": 1798753240717,
   "index": "./index.html",
   "assetGroups": [
     {
@@ -11,6 +11,8 @@
         "ignoreVary": true
       },
       "urls": [
+        "./chunk-6FIM5XLH.js",
+        "./chunk-BE73GQHE.js",
         "./favicon.ico",
         "./icons/icon-128x128.png",
         "./icons/icon-144x144.png",
@@ -21,15 +23,18 @@
         "./icons/icon-72x72.png",
         "./icons/icon-96x96.png",
         "./index.html",
-        "./main-TEY5THM5.js",
+        "./main-ELUXGIKC.js",
         "./manifest.webmanifest",
-        "./styles-XGAFLFEL.css"
+        "./styles-XGAFLFEL.css",
+        "./zxing_reader.wasm"
       ],
       "patterns": []
     }
   ],
   "dataGroups": [],
   "hashTable": {
+    "./chunk-6FIM5XLH.js": "8b1992f4808cb1a4e9251087a69ec8595fceb430",
+    "./chunk-BE73GQHE.js": "668fbb37675b445b830d95c12b7ea7f3b07afdcd",
     "./favicon.ico": "ed90538fac4dd96177ffdbefdae0228a1131c33d",
     "./icons/icon-128x128.png": "087deca8c99cdeb9f566fdae29d59d956171ca5b",
     "./icons/icon-144x144.png": "927841c899a366e6e2c459b6dba3674f36730d9e",
@@ -39,10 +44,11 @@
     "./icons/icon-512x512.png": "5072b94429e3bacf180603e08034f04d79862122",
     "./icons/icon-72x72.png": "67200aacf12e6e6da9ecc0d4c27bc306b13ccf34",
     "./icons/icon-96x96.png": "e38e2cb8146971e00b619208b35cdccd4b84aa98",
-    "./index.html": "44472594293b4d8251a482a4d633562f7616468f",
-    "./main-TEY5THM5.js": "319eb6944821704b6dd0df076ec89a1d6bd0e314",
+    "./index.html": "10f27f0c457a2ab2df3d4a187f1e326e8972d81b",
+    "./main-ELUXGIKC.js": "2e97bda6e21db426a9f493e868ea12d2db0d35a7",
     "./manifest.webmanifest": "35c0c86b78d08c7a1f067e9aa9f27110b3de1755",
-    "./styles-XGAFLFEL.css": "7ee4eb2ff00ff7600fcffba68610f543817a4ded"
+    "./styles-XGAFLFEL.css": "7ee4eb2ff00ff7600fcffba68610f543817a4ded",
+    "./zxing_reader.wasm": "55c93d22764175549c440226f62daabcfeb8c934"
   },
   "navigationUrls": [
     {
